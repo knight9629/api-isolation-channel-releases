@@ -2,7 +2,7 @@
 
 稳定下载入口：[下载最新版](https://github.com/knight9629/api-isolation-channel-releases/releases/latest)
 
-当前稳定版：[v2.4.14](https://github.com/knight9629/api-isolation-channel-releases/releases/tag/v2.4.14)，同一版本提供 Mac DMG 与 Windows EXE，附 SHA-256 校验文件。
+当前稳定版：[v2.7.1](https://github.com/knight9629/api-isolation-channel-releases/releases/tag/v2.7.1)，同一版本提供 Mac DMG 与 Windows EXE，附 SHA-256 校验文件。
 
 - Apple Silicon Mac：macOS 12 及以上。
 - Windows：正式支持 Windows 11 x64；Windows 10 与 Windows ARM 可能不支持。
@@ -19,6 +19,8 @@
 1. 下载名称包含 `Windows-x64` 的 EXE 并运行。
 2. 安装包未使用 Authenticode，Windows 可能显示“未知发布者”或 SmartScreen 提示。
 
-后续可在软件“设置 → 软件更新”中检查新版本。更新只会在用户确认后下载和安装。
+解锁后，点 Mac 菜单栏或 Windows 系统托盘的线路图标打开小面板。Windows 图标也可能在任务栏的隐藏图标中。
+
+在小面板点齿轮，进入“设置 → 软件更新”检查版本。下载和安装都需要用户确认。关闭管理窗口会保留后台通道。
 
 本仓库只用于发布安装包和更新文件，不包含源代码。

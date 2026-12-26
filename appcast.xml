@@ -4,18 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>API 隔离通道</title>
         <item>
-            <title>2.4.14</title>
-            <pubDate>Wed, 23 Sep 2026 14:06:01 +0800</pubDate>
-            <link>https://github.com/knight9629/api-isolation-channel-releases/releases/tag/v2.4.14</link>
-            <sparkle:version>2.4.14</sparkle:version>
-            <sparkle:shortVersionString>2.4.14</sparkle:shortVersionString>
+            <title>2.7.1</title>
+            <pubDate>Fri, 25 Dec 2026 23:08:24 -0800</pubDate>
+            <link>https://github.com/knight9629/api-isolation-channel-releases/releases/tag/v2.7.1</link>
+            <sparkle:version>2.7.1</sparkle:version>
+            <sparkle:shortVersionString>2.7.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# API 隔离通道 v2.4.14
+            <description sparkle:format="markdown"><![CDATA[# API 隔离通道 v2.7.1
 
 - 同一个版本提供 Apple Silicon Mac 与 Windows 11 x64 安装包。
-- 改善 Ads 授权的线路预检、分阶段错误提示和待完成授权恢复。
-- 改善解锁后的后台通道恢复和本地服务启动；修复 Windows 平台兼容问题。
+- 从 Mac 菜单栏或 Windows 系统托盘点开小面板，查看通道与店铺状态，按需打开管理页。
+- 可重试的读取失败保留至少 30 秒等待和一次自动重试，读取异常不再要求人工确认或弹窗。
+- 修复 Windows 上传广告素材和 SP 图片时的文件归属检查。写入、上传与出口校验保护继续生效。
 - Windows 继续支持每天自动检查、用户确认下载和用户确认安装。
 - Windows 更新包必须通过版本、SHA-256 与 Ed25519 签名验证。
 - Windows 10 与 Windows ARM 可能不支持。
@@ -23,10 +24,10 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 注：Mac 未使用 Apple Developer ID 签名且未公证；Windows 未使用 Authenticode。
 ]]></description>
-            <enclosure url="https://github.com/knight9629/api-isolation-channel-releases/releases/download/v2.4.14/API-Isolation-Channel-macOS-arm64-v2.4.14.dmg" length="82395934" type="application/octet-stream" sparkle:edSignature="L8U7pbiRgxWSPFNBRY4e+q4garkCXQnjTLlUCSnrBT/1nJxxzMzSYGjXtmOJYOVZMecy56rdKMXnYXqiAlesDQ=="></enclosure>
+            <enclosure url="https://github.com/knight9629/api-isolation-channel-releases/releases/download/v2.7.1/API-Isolation-Channel-macOS-arm64-v2.7.1.dmg" length="82497245" type="application/octet-stream" sparkle:edSignature="lIw84339g+jl6Pda/vTTpxNn/bzoiKBf8NpC+44MVzEyze6Y4WthzJr+iKzKan0p68qGXhGz/n1Af+zvL5t/Bw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3yoQ+eTOETGYGpivn88+fmRyFy7JXAQUPaCxFQR3Th0dzn6Gbj7Rj0IeLRpmVjCC1wEYyjAdlFsOXiJXi9BdBw==
-length: 2041
+edSignature: +CSDAp1nUCZpfuboJXXx/uZ/9gi7B6lZYiVclD72j519iheDWBC0pDTEGmnwMIwbQTa/Esbtocd5VptvW9z/CQ==
+length: 2216
 -->
